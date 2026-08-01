@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vibe Math Tutor</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="hero-panel">
+      <div>
+        <p class="eyebrow">Grade 12 Algebra Tutor</p>
+        <h1>Vibe Math Tutor</h1>
+        <p class="hero-copy">
+          Learn algebra with a friendly AI coach that explains steps, solves problems, and turns practice into play.
+        </p>
+      </div>
+      <div class="hero-badge">Interactive + Fun + Colorful</div>
+    </header>
+
+    <main class="content-grid">
+      <section class="intro-card glass-card">
+        <h2>Ask me anything algebra</h2>
+        <p>
+          Type a problem or a question about algebra. Your tutor knows all algebra through grade 12, from equations and factoring to functions, inequalities, and more.
+        </p>
+        <div class="pill-row">
+          <span class="pill">Equations</span>
+          <span class="pill">Factoring</span>
+          <span class="pill">Quadratics</span>
+          <span class="pill">Functions</span>
+        </div>
+      </section>
+
+      <section class="chat-card glass-card" aria-label="Math tutor chat">
+        <div class="chat-header">
+          <div>
+            <h2>Chat with your tutor</h2>
+            <p>Ask a question and get step-by-step help in seconds.</p>
+          </div>
+          <div class="sparkle">✨</div>
+        </div>
+
+        <div id="responseArea" class="response-area">
+          <div class="assistant-bubble">
+            <strong>Vibe Tutor:</strong> Hi! Enter any algebra question and I’ll help you understand it.</div>
+        </div>
+
+        <form id="chatForm" class="input-panel">
+          <label for="userInput" class="sr-only">Your algebra question</label>
+          <input id="userInput" type="text" placeholder="e.g. Solve 2x + 5 = 13" autocomplete="off" />
+          <button type="submit" class="send-button">Ask Tutor</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="footer-panel">
+      <p>Powered by your classroom proxy server and a custom algebra chat model.</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
